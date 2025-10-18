@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "budget-bite"
+version = "0.1.0"
+description = "A Streamlit application for finding grocery stores based on user inputs."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+streamlit = "^1.0"
+geopy = "^2.2"
+requests = "^2.26"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
